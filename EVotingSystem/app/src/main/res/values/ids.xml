@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Login Activity -->
+    <item name="etUsername" type="id"/>
+    <item name="etPassword" type="id"/>
+    <item name="btnLogin" type="id"/>
+    <item name="progressBar" type="id"/>
+
+    <!-- Voter Dashboard -->
+    <item name="tvWelcome" type="id"/>
+    <item name="btnRegister" type="id"/>
+    <item name="btnVote" type="id"/>
+    <item name="btnResults" type="id"/>
+    <item name="btnVerify" type="id"/>
+    <item name="btnLanguage" type="id"/>
+    <item name="btnLogout" type="id"/>
+
+    <!-- Election Officer Dashboard -->
+    <item name="btnManageElections" type="id"/>
+    <item name="btnTokenStats" type="id"/>
+    <item name="btnViewResults" type="id"/>
+
+    <!-- Trustee Dashboard -->
+    <item name="btnProvideShare" type="id"/>
+    <item name="btnViewThreshold" type="id"/>
+
+    <!-- Other common IDs -->
+    <item name="toolbar" type="id"/>
+    <item name="recyclerView" type="id"/>
+    <item name="swipeRefresh" type="id"/>
+    <item name="textView" type="id"/>
+    <item name="imageView" type="id"/>
+</resources>

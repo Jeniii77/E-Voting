@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvTrusteeCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/total_trustees_0"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_threshold_minimum_shares_needed"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <SeekBar
+        android:id="@+id/seekBarThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:min="2"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvThresholdValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/threshold_3_shares_required"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/threshold_notes"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/minimum_2_shares_required_n_recommended_3_out_of_5_n_higher_threshold_more_security"
+        android:textSize="12sp"
+        android:textColor="@color/gray"/>
+
+</LinearLayout>

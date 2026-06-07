@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_color">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="primary_light">#4CAF50</color>
+    <color name="primary_color_dark">#1B5E20</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_color">#1565C0</color>
+    <color name="secondary_dark">#0D47A1</color>
+    <color name="secondary_light">#42A5F5</color>
+
+    <!-- Button Colors -->
+    <color name="button_primary">#2E7D32</color>
+    <color name="button_secondary">#1565C0</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#388E3C</color>
+    <color name="warning_orange">#F57C00</color>
+    <color name="error_red">#D32F2F</color>
+    <color name="info_blue">#1976D2</color>
+
+    <!-- Basic Colors -->
+    <color name="gray">#9E9E9E</color>
+    <color name="green">#4CAF50</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Gray Scale -->
+    <color name="gray_50">#FAFAFA</color>
+    <color name="gray_100">#F5F5F5</color>
+    <color name="gray_200">#EEEEEE</color>
+    <color name="gray_300">#E0E0E0</color>
+    <color name="gray_500">#9E9E9E</color>
+    <color name="gray_700">#616161</color>
+    <color name="gray_900">#212121</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface_color">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#E0E0E0</color>
+    <!-- Add these colors to fix the red button issue -->
+    <color name="disabled_gray">#CCCCCC</color>
+    <color name="success_green_light">#E8F5E8</color>
+    <color name="success_green_dark">#2E7D32</color>
+    <color name="error_red_light">#FFEBEE</color>
+    <color name="error_red_dark">#C62828</color>
+    <color name="info_blue_light">#E3F2FD</color>
+    <color name="info_blue_dark">#1565C0</color>
+    <!-- NEW: Winner colors -->
+    <color name="winner_gold">#FFFFD700</color>
+    <color name="winner_green">#FF4CAF50</color>
+    <color name="winner_blue">#FF2196F3</color>
+
+    <!-- NEW: Professional color scheme -->
+    <!-- Dark blue-gray for headers -->
+    <color name="primary_medium">#34495E</color>    <!-- Medium blue-gray -->
+    <color name="secondary_text">#7F8C8D</color>    <!-- Gray for secondary text -->
+   <!-- Professional orange -->
+
+    <!-- Background colors -->
+    <color name="winner_background">#E8F5E8</color> <!-- Light green for winners -->
+    <color name="header_background">#E3F2FD</color> <!-- Light blue for headers -->
+
+    <!-- Holo colors -->
+    <color name="holo_blue_dark">#0099CC</color>
+    <color name="holo_blue_light">#33B5E5</color>
+    <color name="holo_green_dark">#669900</color>
+    <color name="holo_green_light">#99CC00</color>
+    <color name="holo_orange_dark">#FF8800</color>
+    <color name="holo_orange_light">#FFBB33</color>
+    <color name="holo_red_dark">#CC0000</color>
+    <color name="holo_red_light">#FF4444</color>
+    <color name="holo_purple">#AA66CC</color>
+
+    <color name="background">#F5F5F5</color>
+
+    <color name="primary">#2196F3</color>
+    <color name="secondary">#757575</color>
+
+
+    <!-- Status colors -->
+    <color name="error">#F44336</color>
+    <color name="error_light">#FFEBEE</color>
+    <color name="error_dark">#C62828</color>
+
+    <color name="warning">#FF9800</color>
+    <color name="warning_light">#FFF3E0</color>
+    <color name="warning_dark">#EF6C00</color>
+
+    <color name="info">#2196F3</color>
+    <color name="info_light">#E3F2FD</color>
+    <color name="info_dark">#1565C0</color>
+</resources>

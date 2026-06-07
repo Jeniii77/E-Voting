@@ -1,0 +1,162 @@
+{
+  "info": {
+    "name": "E-Voting Backend",
+    "_postman_id": "evoting-collection-001",
+    "description": "CRUD APIs for E-Voting System",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Get All Users",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": ["{{baseUrl}}"],
+              "path": ["users"]
+            }
+          }
+        },
+        {
+          "name": "Get User by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/users/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["users","1"]
+            }
+          }
+        },
+        {
+          "name": "Create User",
+          "request": {
+            "method": "POST",
+            "header": [{"key":"Content-Type","value":"application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Gomathi\",\n  \"email\": \"gomathi@example.com\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users",
+              "host": ["{{baseUrl}}"],
+              "path": ["users"]
+            }
+          }
+        },
+        {
+          "name": "Update User",
+          "request": {
+            "method": "PUT",
+            "header": [{"key":"Content-Type","value":"application/json"}],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Gomathi Updated\",\n  \"email\": \"gomathi_updated@example.com\"\n}"
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["users","1"]
+            }
+          }
+        },
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/users/1",
+              "host": ["{{baseUrl}}"],
+              "path": ["users","1"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Voters",
+      "item": [
+        {
+          "name": "Get All Voters",
+          "request": {"method":"GET","header":[],"url":{"raw":"{{baseUrl}}/voters","host":["{{baseUrl}}"],"path":["voters"]}}
+        },
+        {
+          "name": "Create Voter",
+          "request": {
+            "method":"POST",
+            "header":[{"key":"Content-Type","value":"application/json"}],
+            "body":{"mode":"raw","raw":"{\n  \"name\":\"Voter1\",\n  \"email\":\"voter1@example.com\",\n  \"voterId\":\"VOTER123\",\n  \"password\":\"123456\"\n}"},
+            "url":{"raw":"{{baseUrl}}/voters","host":["{{baseUrl}}"],"path":["voters"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Candidates",
+      "item": [
+        {
+          "name": "Get All Candidates",
+          "request": {"method":"GET","header":[],"url":{"raw":"{{baseUrl}}/candidates","host":["{{baseUrl}}"],"path":["candidates"]}}
+        },
+        {
+          "name": "Create Candidate",
+          "request": {
+            "method":"POST",
+            "header":[{"key":"Content-Type","value":"application/json"}],
+            "body":{"mode":"raw","raw":"{\n  \"name\":\"Candidate1\"\n}"},
+            "url":{"raw":"{{baseUrl}}/candidates","host":["{{baseUrl}}"],"path":["candidates"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Elections",
+      "item": [
+        {
+          "name": "Get All Elections",
+          "request": {"method":"GET","header":[],"url":{"raw":"{{baseUrl}}/elections","host":["{{baseUrl}}"],"path":["elections"]}}
+        },
+        {
+          "name": "Create Election",
+          "request": {
+            "method":"POST",
+            "header":[{"key":"Content-Type","value":"application/json"}],
+            "body":{"mode":"raw","raw":"{\n  \"name\":\"Election1\",\n  \"startDate\":\"2025-08-20\",\n  \"endDate\":\"2025-08-25\"\n}"},
+            "url":{"raw":"{{baseUrl}}/elections","host":["{{baseUrl}}"],"path":["elections"]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "Votes",
+      "item": [
+        {
+          "name": "Get All Votes",
+          "request": {"method":"GET","header":[],"url":{"raw":"{{baseUrl}}/votes","host":["{{baseUrl}}"],"path":["votes"]}}
+        },
+        {
+          "name": "Create Vote",
+          "request": {
+            "method":"POST",
+            "header":[{"key":"Content-Type","value":"application/json"}],
+            "body":{"mode":"raw","raw":"{\n  \"voterId\":1,\n  \"candidateId\":1,\n  \"electionId\":1\n}"},
+            "url":{"raw":"{{baseUrl}}/votes","host":["{{baseUrl}}"],"path":["votes"]}
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/api",
+      "type": "string"
+    }
+  ]
+}

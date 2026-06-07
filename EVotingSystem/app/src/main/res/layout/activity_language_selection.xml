@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/background_light"
+    android:padding="32dp">
+
+    <!-- App Logo/Icon -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_voting"
+        android:contentDescription="@string/app_name"
+        app:tint="@color/primary_color"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/select_language"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:layout_marginBottom="60dp"
+        android:lineSpacingExtra="8sp" />
+
+    <!-- English Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEnglish"
+        style="@style/PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/english"
+        android:textSize="18sp"
+        android:drawableStart="@drawable/ic_flag_uk"
+        android:drawablePadding="16dp"
+        android:paddingStart="24dp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Tamil Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTamil"
+        style="@style/PrimaryButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="@string/tamil"
+        android:textSize="18sp"
+        android:drawableStart="@drawable/ic_flag_india"
+        android:drawablePadding="16dp"
+        android:paddingStart="24dp" />
+
+    <!-- Instruction Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/you_can_change_language_later_in_settings"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:layout_marginTop="40dp" />
+
+</LinearLayout>
